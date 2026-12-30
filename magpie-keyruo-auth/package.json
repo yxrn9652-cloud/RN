@@ -1,0 +1,43 @@
+{
+  "description": "magpie/OpenCode provider plugin for keyruo (api.keyruo.com) GPT models: Chat requests translated to the Responses streaming surface with Codex client identity",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "handoff.mjs",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "keyruo"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "keyruo",
+    "maxConcurrency": 5,
+    "summary": {
+      "en": "keyruo GPT models (6.3 Astra / 6.1 Sol) via native Responses with Codex client identity, wallet balance in quota.",
+      "zh": "keyruo GPT 模型（6.3 Astra / 6.1 Sol）：原生 Responses 协议 + Codex 客户端身份，额度卡显示钱包余额。"
+    }
+  },
+  "main": "./index.mjs",
+  "name": "magpie-keyruo-auth",
+  "type": "module",
+  "version": "0.2.2-local.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeffrey-done/magpie-keyruo-auth.git"
+  },
+  "scripts": {
+    "test": "node test/test.mjs && node test/handoff.test.mjs"
+  }
+}
